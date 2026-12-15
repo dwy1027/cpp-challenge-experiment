@@ -1,0 +1,12 @@
+#!/bin/bash -l
+#SBATCH --partition=cuda-ext.q
+#SBATCH -w aolin-gpu-1
+#SBATCH --exclusive
+#SBATCH --job-name=CH1-fast
+#SBATCH --output=OUT.txt
+
+# compile for CPU
+g++ -Ofast -march=native -funroll-loops -flto CH1.cpp -o CH1
+
+# execute and measure total time and general performance counters
+perf stat -e cycles,instructions ./CH1
