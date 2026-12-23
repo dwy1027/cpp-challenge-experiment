@@ -1,8 +1,21 @@
+# Build artifacts
 *.o
-*.elf
-*.bin
+*.obj
 *.out
-*.log
-.env
-.metadata/
+*.exe
+a.out
+CH1
+coursework/CH1
 build/
+
+# Local run output
+*.log
+OUT.txt
+.env
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
