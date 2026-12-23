@@ -12,6 +12,9 @@
 * - RNG uses Xorshift for speed.
 ************************************************/
 
+#include <algorithm>
+#include <cstdint>
+#include <cstdlib>
 #include <iostream>
 #include <string>
 using namespace std;
